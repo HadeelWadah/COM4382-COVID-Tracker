@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌍 Global COVID-19 Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌍 Global COVID-19 Tracker</h1>
+            <p>Real-time pandemic data and statistics</p>
+        </header>
+
+        <div class="controls">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="🔍 Search for a country...">
+            </div>
+            <select id="sortSelect">
+                <option value="confirmed">Sort by Confirmed Cases</option>
+                <option value="deaths">Sort by Deaths</option>
+                <option value="recovered">Sort by Recovered</option>
+            </select>
+            <button onclick="refreshData()">🔄 Refresh Data</button>
+        </div>
+
+        <div class="stats-grid" id="globalStats">
+            <div class="loading">Loading global statistics...</div>
+        </div>
+
+        <div class="countries-list" id="countriesList">
+            <div class="loading">Loading countries list...</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
